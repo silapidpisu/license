@@ -32,7 +32,7 @@ NFRF distinguishes between legitimate access to knowledge and the exploitation o
 
 This repository is the canonical source of the NFRF license.
 
-- `LICENCE.md` — normative license text.
+- `LICENCE` — normative license text.
 - `README.md` — overview, purpose, principles, and explanatory materials.
 
 In case of any discrepancy, the normative license text takes precedence over this README.
